@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="PL-EstructurasDeDatos" Database="" Version="10000">
+  <Project Name="PL-EstructurasDeDatos" Path="PL-EstructurasDeDatos/PL-EstructurasDeDatos.project" Active="Yes"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="PL-EstructurasDeDatos" ConfigName="Debug"/>
+      <Project Name="PL-EstructurasDeDatos" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="PL-EstructurasDeDatos" ConfigName="Release"/>
+      <Project Name="PL-EstructurasDeDatos" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>

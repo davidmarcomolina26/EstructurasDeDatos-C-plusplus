@@ -1,0 +1,85 @@
+[{
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoCola.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Cola.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Pila.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoLista.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Aficionado.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\main.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\main.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\main.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoPila.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Lista.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.hpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.hpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Gestor.hpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\NodoArbol.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }, {
+  "file": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.cpp",
+  "directory": "C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos",
+  "command": "clang++ -c C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.cpp -o C:\\Users\\david\\OneDrive\\Documentos\\PL2-EstructurasDeDatosDavidMarcoMolina_IsmaelAbad\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\PL-EstructurasDeDatos\\Arbol.cpp.o  -I. -I.  -gdwarf-2  -O0  -Wall"
+ }]
